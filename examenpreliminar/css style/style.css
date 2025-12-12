@@ -1,0 +1,40 @@
+h1 {
+    width: 100%;                /* Ocupa todo el ancho */
+    background-color: #1f3145;   /* Azul */
+    color: white;                /* Texto blanco */
+    padding: 20px;               /* Espacio interno */
+    text-align: center;          /* Centra el texto */
+    font-size: 50px;             /* Tamaño del texto */
+    font-weight: bold;     
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.footer {
+  background: #0a3d62;     /* Azul oscuro */
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.footer-content h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.footer-content p {
+  margin: 5px 0 15px;
+  font-size: 14px;
+}
+
+.social a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.social a:hover {
+  text-decoration: underline;
+}
